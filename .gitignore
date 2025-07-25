@@ -1,6 +1,4 @@
 node_modules
-.env
-.env.local
 .env.production.local
 .env.development.local
 npm-debug.log*
@@ -8,3 +6,4 @@ yarn-debug.log*
 yarn-error.log*
 .vercel
 dist/
+config.bat

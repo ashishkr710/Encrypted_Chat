@@ -7,10 +7,10 @@
     "node": ">=18.0.0"
   },
   "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server.js",
+    "start": "node init && node server.js",
+    "dev": "node init && nodemon server.js",
     "client": "open public/index.html || xdg-open public/index.html",
-    "build": "echo 'No build needed for vanilla JS'",
+    "build": "node init && echo 'No build needed for vanilla JS'",
     "test": "echo 'No tests configured'"
   },
   "dependencies": {
